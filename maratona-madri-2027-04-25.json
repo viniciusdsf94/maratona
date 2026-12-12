@@ -1,0 +1,3362 @@
+{
+  "version": "1.0",
+  "meta": {
+    "id": "maratona-madri-2027-04-25",
+    "athlete": "Vinícius Fernandes",
+    "event": "Maratona de Madri (Zurich Rock ’n’ Roll Running Series)",
+    "eventDate": "2027-04-25",
+    "planStartDate": "2026-12-14",
+    "planEndDate": "2027-04-25",
+    "createdAt": "2026-12-12T12:00:00Z",
+    "updatedAt": "2026-12-12T12:00:00Z",
+    "totalWeeks": 19,
+    "generatedBy": "Claude Coach"
+  },
+  "preferences": {
+    "swim": "meters",
+    "bike": "kilometers",
+    "run": "kilometers",
+    "firstDayOfWeek": "monday"
+  },
+  "assessment": {
+    "foundation": {
+      "raceHistory": [
+        "Meia maratona 1:53:49 (10/05/2026)",
+        "10K em 51:23 (30/08/2026)",
+        "5K em 23:06 (28/07/2026)",
+        "Longões de 21-22 km entre ago e nov/2026"
+      ],
+      "peakTrainingLoad": 4.5,
+      "foundationLevel": "intermediate",
+      "yearsInSport": 1
+    },
+    "currentForm": {
+      "weeklyVolume": {
+        "total": 3.3,
+        "run": 3.3
+      },
+      "longestSessions": {
+        "run": 22
+      },
+      "consistency": 26
+    },
+    "strengths": [
+      {
+        "sport": "run",
+        "evidence": "Boa velocidade para o volume: 5K 23:06, 10K 51:23 e meia 1:53:49"
+      }
+    ],
+    "limiters": [
+      {
+        "sport": "run",
+        "evidence": "Volume e regularidade: média de ~31 km/semana nas últimas 8 semanas (pico de 43 km); registro de 'quebra' num longão de 21 km"
+      }
+    ],
+    "constraints": [
+      "Joelho com inchaço recorrente; início de tratamento médico com corticoide",
+      "Canelite ocasional",
+      "4 dias de corrida por semana",
+      "Treino em clima quente e úmido (Rio) para prova em clima ameno (Madri)",
+      "Zonas baseadas em ritmo e provas recentes (sem dados de FC): validar no teste da semana 6"
+    ]
+  },
+  "zones": {
+    "run": {
+      "pace": {
+        "thresholdPace": "5:12/km",
+        "thresholdPaceSeconds": 312,
+        "zones": [
+          {
+            "zone": "R",
+            "name": "Recuperação",
+            "pace": "6:40–7:00/km",
+            "paceSeconds": 410
+          },
+          {
+            "zone": "E",
+            "name": "Fácil (Z2)",
+            "pace": "6:10–6:40/km",
+            "paceSeconds": 385
+          },
+          {
+            "zone": "M",
+            "name": "Ritmo de maratona",
+            "pace": "5:36–5:42/km (alvo 5:38)",
+            "paceSeconds": 338
+          },
+          {
+            "zone": "T",
+            "name": "Limiar",
+            "pace": "5:10–5:18/km",
+            "paceSeconds": 312
+          },
+          {
+            "zone": "I",
+            "name": "Intervalado (VO2máx)",
+            "pace": "4:50–4:55/km",
+            "paceSeconds": 292
+          },
+          {
+            "zone": "Rep",
+            "name": "Repetição/strides",
+            "pace": "4:35–4:45/km",
+            "paceSeconds": 278
+          }
+        ]
+      }
+    }
+  },
+  "phases": [
+    {
+      "name": "Base",
+      "startWeek": 1,
+      "endWeek": 6,
+      "focus": "Retomada segura e base aeróbica, com o joelho sob controle",
+      "weeklyHoursRange": {
+        "low": 4.0,
+        "high": 5.2
+      },
+      "keyWorkouts": [
+        "Longão leve progressivo (11 → 16 km)",
+        "Teste de limiar de 30 min (semana 6)",
+        "Força de prevenção 2x/semana"
+      ],
+      "physiologicalGoals": [
+        "Densidade mitocondrial e capilarização",
+        "Tolerância de tendões e canelas à carga",
+        "Rotina consistente de 4 corridas/semana"
+      ]
+    },
+    {
+      "name": "Desenvolvimento",
+      "startWeek": 7,
+      "endWeek": 12,
+      "focus": "Aumentar volume, limiar e primeiro contato com o ritmo de maratona",
+      "weeklyHoursRange": {
+        "low": 4.5,
+        "high": 6.5
+      },
+      "keyWorkouts": [
+        "Subidas curtas (semana 7)",
+        "Cruise intervals e tempo contínuo",
+        "Longões de 18-22 km com nutrição"
+      ],
+      "physiologicalGoals": [
+        "Limiar de lactato mais alto",
+        "Economia de corrida",
+        "Treino do intestino para carboidrato"
+      ]
+    },
+    {
+      "name": "Específica",
+      "startWeek": 13,
+      "endWeek": 16,
+      "focus": "Especificidade de maratona: ritmo de prova em fadiga",
+      "weeklyHoursRange": {
+        "low": 6.4,
+        "high": 7.2
+      },
+      "keyWorkouts": [
+        "Longões com 4-10 km a 5:38/km",
+        "Terça em ritmo de maratona",
+        "Ensaio geral de 30 km (semana 16)"
+      ],
+      "physiologicalGoals": [
+        "Resistência muscular em ritmo de prova",
+        "Eficiência de uso de gordura/carboidrato",
+        "Confiança de ritmo"
+      ]
+    },
+    {
+      "name": "Polimento",
+      "startWeek": 17,
+      "endWeek": 19,
+      "focus": "Reduzir volume mantendo intensidade; chegar descansado",
+      "weeklyHoursRange": {
+        "low": 4.1,
+        "high": 5.8
+      },
+      "keyWorkouts": [
+        "Ritmo de maratona em doses curtas",
+        "Sono e nutrição",
+        "Kit/equipamento testado"
+      ],
+      "physiologicalGoals": [
+        "Supercompensação de glicogênio",
+        "Recuperação muscular e tendinosa",
+        "Frescor neuromuscular"
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "weekNumber": 1,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "phase": "Base",
+      "focus": "Retomada segura: volume baixo, tudo fácil, joelho em observação",
+      "targetHours": 4.2,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2026-12-14",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w1-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w1-tue-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida leve + strides",
+              "description": "7 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando.",
+              "durationMinutes": 46,
+              "distanceMeters": 7000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w1-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 34,
+              "distanceMeters": 5000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w1-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w1-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 32,
+              "distanceMeters": 5000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "5 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w1-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w1-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 11 km",
+              "description": "Longão leve: ritmo de conversa, caminhe 1 min a cada 25 min se o joelho pedir.",
+              "durationMinutes": 69,
+              "distanceMeters": 11000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve: ritmo de conversa, caminhe 1 min a cada 25 min se o joelho pedir. Total: 11 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.2,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.0,
+            "km": 28
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 2,
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "phase": "Base",
+      "focus": "Consolidar rotina; primeiros estímulos curtos de ritmo",
+      "targetHours": 4.4,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w2-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w2-tue-run",
+              "sport": "run",
+              "type": "intervals",
+              "name": "Fartlek leve",
+              "description": "Fartlek leve. 6 x 1 min em esforço de 10K (~5:00/km), 2 min trote leve entre os tiros. Total do treino: 7 km.",
+              "durationMinutes": 43,
+              "distanceMeters": 7000,
+              "primaryZone": "Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "4:55",
+                "high": "5:05"
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 6 x 1 min em esforço de 10K (~5:00/km), 2 min trote leve entre os tiros\nVolta à calma: 1,5 km bem leves\nTotal: 7 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w2-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 34,
+              "distanceMeters": 5000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w2-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w2-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "6 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 39,
+              "distanceMeters": 6000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "6 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w2-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w2-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 12 km",
+              "description": "Longão leve em ritmo de conversa.",
+              "durationMinutes": 76,
+              "distanceMeters": 12000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 12 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.4,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.2,
+            "km": 30
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 3,
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-03",
+      "phase": "Base",
+      "focus": "Base aeróbica + tempo introdutório",
+      "targetHours": 4.7,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2026-12-28",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w3-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w3-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Tempo introdutório",
+              "description": "Tempo introdutório. 3 x 6 min a ~5:20/km (confortavelmente forte), 2 min trote entre as repetições. Total do treino: 8 km.",
+              "durationMinutes": 50,
+              "distanceMeters": 8000,
+              "primaryZone": "Z3",
+              "rpe": 6,
+              "completed": false,
+              "targetPace": {
+                "low": "5:15",
+                "high": "5:25"
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 3 x 6 min a ~5:20/km (confortavelmente forte), 2 min trote entre as repetições\nVolta à calma: 1,5 km bem leves\nTotal: 8 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w3-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w3-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w3-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "6 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 39,
+              "distanceMeters": 6000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "6 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w3-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w3-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 13 km",
+              "description": "Longão leve em ritmo de conversa.",
+              "durationMinutes": 82,
+              "distanceMeters": 13000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 13 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.7,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.5,
+            "km": 33
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 4,
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-10",
+      "phase": "Base",
+      "focus": "Semana de recuperação (absorver a carga)",
+      "targetHours": 4.0,
+      "isRecoveryWeek": true,
+      "days": [
+        {
+          "date": "2027-01-04",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w4-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w4-tue-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida leve + strides",
+              "description": "6 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 39,
+              "distanceMeters": 6000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 6 km\nFinal: 6 x 20 s de strides relaxados"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w4-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 34,
+              "distanceMeters": 5000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w4-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w4-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 32,
+              "distanceMeters": 5000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "5 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w4-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w4-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão de recuperação 10 km",
+              "description": "Longão curto de recuperação, bem leve.",
+              "durationMinutes": 63,
+              "distanceMeters": 10000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão curto de recuperação, bem leve. Total: 10 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.0,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 2.8,
+            "km": 26
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 5,
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-17",
+      "phase": "Base",
+      "focus": "Aumentar volume; primeiro bloco de limiar",
+      "targetHours": 4.9,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-01-11",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w5-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-12",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w5-tue-run",
+              "sport": "run",
+              "type": "threshold",
+              "name": "Limiar em blocos",
+              "description": "Limiar em blocos. 2 x 10 min a ~5:15/km (ritmo de limiar), 3 min trote entre os blocos. Total do treino: 8 km.",
+              "durationMinutes": 50,
+              "distanceMeters": 8000,
+              "primaryZone": "Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:10",
+                "high": "5:18"
+              },
+              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 x 10 min a ~5:15/km (ritmo de limiar), 3 min trote entre os blocos\nVolta à calma: 1,7 km bem leves\nTotal: 8 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-13",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w5-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w5-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-15",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w5-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "7 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 46,
+              "distanceMeters": 7000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "7 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-16",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w5-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-17",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w5-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 14 km",
+              "description": "Longão leve em ritmo de conversa.",
+              "durationMinutes": 88,
+              "distanceMeters": 14000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 14 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.9,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.7,
+            "km": 35
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 6,
+      "startDate": "2027-01-18",
+      "endDate": "2027-01-24",
+      "phase": "Base",
+      "focus": "Teste de limiar (30 min) para validar as zonas",
+      "targetHours": 5.2,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-01-18",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w6-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-19",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w6-tue-run",
+              "sport": "run",
+              "type": "threshold",
+              "name": "Teste de limiar 30 min",
+              "description": "Teste de limiar 30 min. 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média = seu LTHR. Total do treino: 9 km.",
+              "durationMinutes": 56,
+              "distanceMeters": 9000,
+              "primaryZone": "Z4-Z5",
+              "rpe": 8,
+              "completed": false,
+              "targetPace": {
+                "low": "5:10",
+                "high": "5:20"
+              },
+              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média = seu LTHR\nVolta à calma: 1,3 km bem leves\nTotal: 9 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-20",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w6-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-21",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w6-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de base – membros inferiores (40 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 40,
+              "rpe": 5,
+              "humanReadable": "Agachamento parcial na cadeira/caixa, amplitude SEM dor, 3x10 | Ponte de glúteo unilateral 3x10 | Levantamento terra romeno unilateral com halter leve 3x8 | Elevação de panturrilha em pé 3x15 + sentada (sóleo) 3x15 | Tibial anterior 2x20 | Prancha 3x45 s",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-22",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w6-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "7 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 46,
+              "distanceMeters": 7000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "7 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-23",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w6-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-24",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w6-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 16 km",
+              "description": "Longão leve; ritmo constante, sem acelerar.",
+              "durationMinutes": 101,
+              "distanceMeters": 16000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve; ritmo constante, sem acelerar. Total: 16 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.2,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 4.0,
+            "km": 38
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 7,
+      "startDate": "2027-01-25",
+      "endDate": "2027-01-31",
+      "phase": "Desenvolvimento",
+      "focus": "Subidas curtas (percurso de Madri tem ~370 m de ganho)",
+      "targetHours": 5.6,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-01-25",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w7-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-26",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w7-tue-run",
+              "sport": "run",
+              "type": "hills",
+              "name": "Subidas curtas",
+              "description": "Subidas curtas. 6 x 45 s em subida suave (4-5%), esforço de 5K (forte, mas controlado); desça caminhando/trotando. Só faça se o joelho estiver tranquilo. Total do treino: 9 km.",
+              "durationMinutes": 56,
+              "distanceMeters": 9000,
+              "primaryZone": "Z5",
+              "rpe": 8,
+              "completed": false,
+              "humanReadable": "Aquecimento: 4 km leves (6:15–6:45/km)\nPrincipal: 6 x 45 s em subida suave (4-5%), esforço de 5K (forte, mas controlado); desça caminhando/trotando. Só faça se o joelho estiver tranquilo\nVolta à calma: 3 km bem leves\nTotal: 9 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-27",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w7-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 47,
+              "distanceMeters": 7000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-28",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w7-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-29",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w7-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-30",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w7-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-01-31",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w7-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 17 km",
+              "description": "Longão leve; hidrate bem (calor do Rio).",
+              "durationMinutes": 107,
+              "distanceMeters": 17000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve; hidrate bem (calor do Rio). Total: 17 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.6,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 4.4,
+            "km": 41
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 8,
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-07",
+      "phase": "Desenvolvimento",
+      "focus": "Semana de recuperação",
+      "targetHours": 4.5,
+      "isRecoveryWeek": true,
+      "days": [
+        {
+          "date": "2027-02-01",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w8-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-02",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w8-tue-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida leve + strides",
+              "description": "7 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 46,
+              "distanceMeters": 7000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-03",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w8-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 34,
+              "distanceMeters": 5000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-04",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w8-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-05",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w8-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 32,
+              "distanceMeters": 5000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "5 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-06",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w8-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-07",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w8-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão de recuperação 13 km",
+              "description": "Longão de recuperação, bem leve.",
+              "durationMinutes": 82,
+              "distanceMeters": 13000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão de recuperação, bem leve. Total: 13 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.5,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.2,
+            "km": 30
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 9,
+      "startDate": "2027-02-08",
+      "endDate": "2027-02-14",
+      "phase": "Desenvolvimento",
+      "focus": "Limiar em intervalos + longão com nutrição",
+      "targetHours": 5.8,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-02-08",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w9-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-09",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w9-tue-run",
+              "sport": "run",
+              "type": "threshold",
+              "name": "Cruise intervals",
+              "description": "Cruise intervals. 3 x 2 km a ~5:15/km, 2 min trote entre as repetições. Total do treino: 10 km.",
+              "durationMinutes": 62,
+              "distanceMeters": 10000,
+              "primaryZone": "Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:10",
+                "high": "5:18"
+              },
+              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote entre as repetições\nVolta à calma: 1,4 km bem leves\nTotal: 10 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-10",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w9-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 47,
+              "distanceMeters": 7000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-11",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w9-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-12",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w9-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-13",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w9-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-14",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w9-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 18 km",
+              "description": "Longão leve + treino de nutrição: gel/carboidrato a cada 40 min.",
+              "durationMinutes": 113,
+              "distanceMeters": 18000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve + treino de nutrição: gel/carboidrato a cada 40 min. Total: 18 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.8,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 4.6,
+            "km": 43
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 10,
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-21",
+      "phase": "Desenvolvimento",
+      "focus": "Tempo contínuo; primeiro longão de 21 km",
+      "targetHours": 6.1,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-02-15",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w10-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-16",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w10-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Tempo contínuo",
+              "description": "Tempo contínuo. 25 min contínuos a ~5:15-5:20/km. Total do treino: 10 km.",
+              "durationMinutes": 62,
+              "distanceMeters": 10000,
+              "primaryZone": "Z3-Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:12",
+                "high": "5:20"
+              },
+              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 25 min contínuos a ~5:15-5:20/km\nVolta à calma: 2,2 km bem leves\nTotal: 10 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-17",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w10-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 47,
+              "distanceMeters": 7000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-18",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w10-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-19",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w10-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w10-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-21",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w10-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 21 km",
+              "description": "Primeiro longão de 21 km: leve; carboidrato 45-60 g/h para treinar o intestino.",
+              "durationMinutes": 132,
+              "distanceMeters": 21000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Primeiro longão de 21 km: leve; carboidrato 45-60 g/h para treinar o intestino. Total: 21 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 6.1,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 4.9,
+            "km": 46
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 11,
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-28",
+      "phase": "Desenvolvimento",
+      "focus": "Primeiro contato com o ritmo de maratona (5:38/km)",
+      "targetHours": 6.5,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-02-22",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w11-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-23",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w11-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Ritmo de maratona",
+              "description": "Ritmo de maratona. 2 x 3 km a 5:38/km (ritmo de prova), 1 km leve entre os blocos. Total do treino: 11 km.",
+              "durationMinutes": 68,
+              "distanceMeters": 11000,
+              "primaryZone": "MP",
+              "rpe": 6,
+              "completed": false,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 2 x 3 km a 5:38/km (ritmo de prova), 1 km leve entre os blocos\nVolta à calma: 1,5 km bem leves\nTotal: 11 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-24",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w11-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 54,
+              "distanceMeters": 8000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-25",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w11-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-26",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w11-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-02-27",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w11-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-02-28",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w11-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 22 km",
+              "description": "Longão leve; testar o gel e o isotônico que serão usados na prova.",
+              "durationMinutes": 139,
+              "distanceMeters": 22000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve; testar o gel e o isotônico que serão usados na prova. Total: 22 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 6.5,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 5.2,
+            "km": 49
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 12,
+      "startDate": "2027-03-01",
+      "endDate": "2027-03-07",
+      "phase": "Desenvolvimento",
+      "focus": "Semana de recuperação",
+      "targetHours": 5.1,
+      "isRecoveryWeek": true,
+      "days": [
+        {
+          "date": "2027-03-01",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w12-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-02",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w12-tue-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida leve + strides",
+              "description": "8 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 8 km\nFinal: 6 x 20 s de strides relaxados"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-03",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w12-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-04",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w12-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força – membros inferiores (45 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 45,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 3x8 (se o joelho estiver estável) | Step-up em caixa baixa 3x8 cada perna | Levantamento terra romeno 3x8 | Panturrilha em pé com carga 3x10 + sentada 3x12 | Tibial anterior 2x20 | Prancha + prancha lateral",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-05",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w12-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "6 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 39,
+              "distanceMeters": 6000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "6 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-06",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w12-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-07",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w12-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão de recuperação 16 km",
+              "description": "Longão de recuperação, leve.",
+              "durationMinutes": 101,
+              "distanceMeters": 16000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão de recuperação, leve. Total: 16 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.1,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.9,
+            "km": 36
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.2
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 13,
+      "startDate": "2027-03-08",
+      "endDate": "2027-03-14",
+      "phase": "Específica",
+      "focus": "Limiar + longão com final em ritmo de prova",
+      "targetHours": 6.4,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-03-08",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w13-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w13-tue-run",
+              "sport": "run",
+              "type": "threshold",
+              "name": "Limiar em intervalos",
+              "description": "Limiar em intervalos. 4 x 1,6 km a 5:10-5:15/km, 90 s trote entre as repetições. Total do treino: 11 km.",
+              "durationMinutes": 68,
+              "distanceMeters": 11000,
+              "primaryZone": "Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:10",
+                "high": "5:15"
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 4 x 1,6 km a 5:10-5:15/km, 90 s trote entre as repetições\nVolta à calma: 1,3 km bem leves\nTotal: 11 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w13-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 54,
+              "distanceMeters": 8000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w13-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de manutenção (35 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 35,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 2x8 | Step-up 2x8 cada perna | Terra romeno unilateral 2x8 | Panturrilha 2x10 | Tibial anterior 2x15 | Core 2 séries",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w13-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w13-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w13-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 23 km",
+              "description": "19 km leves + 4 km finais a 5:38/km (ritmo de prova).",
+              "durationMinutes": 145,
+              "distanceMeters": 23000,
+              "primaryZone": "Z2 + MP",
+              "rpe": 6,
+              "completed": false,
+              "humanReadable": "19 km leves + 4 km finais a 5:38/km (ritmo de prova). Total: 23 km.",
+              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 6.4,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 5.3,
+            "km": 50
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.1
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 14,
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-21",
+      "phase": "Específica",
+      "focus": "Ritmo de maratona na terça; longão com estratégia de nutrição",
+      "targetHours": 6.7,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-03-15",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w14-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-16",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w14-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Ritmo de maratona",
+              "description": "Ritmo de maratona. 2 x 4 km a 5:38/km, 1 km leve entre os blocos. Total do treino: 12 km.",
+              "durationMinutes": 74,
+              "distanceMeters": 12000,
+              "primaryZone": "MP",
+              "rpe": 6,
+              "completed": false,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 x 4 km a 5:38/km, 1 km leve entre os blocos\nVolta à calma: 1 km bem leves\nTotal: 12 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-17",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w14-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 54,
+              "distanceMeters": 8000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-18",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w14-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de manutenção (35 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 35,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 2x8 | Step-up 2x8 cada perna | Terra romeno unilateral 2x8 | Panturrilha 2x10 | Tibial anterior 2x15 | Core 2 séries",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-19",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w14-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-20",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w14-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-21",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w14-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 25 km",
+              "description": "Longão leve; 60 g de carboidrato por hora, exatamente como na prova.",
+              "durationMinutes": 158,
+              "distanceMeters": 25000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão leve; 60 g de carboidrato por hora, exatamente como na prova. Total: 25 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 6.7,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 5.6,
+            "km": 53
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.1
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 15,
+      "startDate": "2027-03-22",
+      "endDate": "2027-03-28",
+      "phase": "Específica",
+      "focus": "Tempo contínuo; longão com 8 km em ritmo de prova",
+      "targetHours": 7.0,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-03-22",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w15-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-23",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w15-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Tempo contínuo",
+              "description": "Tempo contínuo. 6 km contínuos a ~5:15-5:20/km. Total do treino: 12 km.",
+              "durationMinutes": 74,
+              "distanceMeters": 12000,
+              "primaryZone": "Z3-Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:12",
+                "high": "5:20"
+              },
+              "humanReadable": "Aquecimento: 3,5 km leves (6:15–6:45/km)\nPrincipal: 6 km contínuos a ~5:15-5:20/km\nVolta à calma: 2,5 km bem leves\nTotal: 12 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-24",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w15-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 54,
+              "distanceMeters": 8000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-25",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w15-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de manutenção (35 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 35,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 2x8 | Step-up 2x8 cada perna | Terra romeno unilateral 2x8 | Panturrilha 2x10 | Tibial anterior 2x15 | Core 2 séries",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-26",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w15-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "9 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 58,
+              "distanceMeters": 9000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "9 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-03-27",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w15-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-28",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w15-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 27 km",
+              "description": "15 km leves + 8 km a 5:38/km + 4 km leves.",
+              "durationMinutes": 170,
+              "distanceMeters": 27000,
+              "primaryZone": "Z2 + MP",
+              "rpe": 6,
+              "completed": false,
+              "humanReadable": "15 km leves + 8 km a 5:38/km + 4 km leves. Total: 27 km.",
+              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 7.0,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 5.9,
+            "km": 56
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.1
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 16,
+      "startDate": "2027-03-29",
+      "endDate": "2027-04-04",
+      "phase": "Específica",
+      "focus": "Semana de pico: ensaio geral de 30 km (10 km em ritmo de prova)",
+      "targetHours": 7.2,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-03-29",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w16-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força leve + prevenção (25-30 min)",
+              "description": "Fortalecimento de quadril, panturrilha e tibial para proteger joelho e canela.",
+              "durationMinutes": 30,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-03-30",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w16-tue-run",
+              "sport": "run",
+              "type": "threshold",
+              "name": "Limiar curto",
+              "description": "Limiar curto. 3 x 2 km a ~5:15/km, 2 min trote (sessão mais curta: pernas guardadas para o longão de 30 km). Total do treino: 12 km.",
+              "durationMinutes": 74,
+              "distanceMeters": 12000,
+              "primaryZone": "Z4",
+              "rpe": 7,
+              "completed": false,
+              "targetPace": {
+                "low": "5:10",
+                "high": "5:18"
+              },
+              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote (sessão mais curta: pernas guardadas para o longão de 30 km)\nVolta à calma: 2,4 km bem leves\nTotal: 12 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-31",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w16-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 54,
+              "distanceMeters": 8000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-01",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w16-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força de manutenção (35 min)",
+              "description": "Fortalecimento principal da semana. Pare qualquer exercício que cause dor no joelho (inchaço = não repetir).",
+              "durationMinutes": 35,
+              "rpe": 5,
+              "humanReadable": "Agachamento goblet 2x8 | Step-up 2x8 cada perna | Terra romeno unilateral 2x8 | Panturrilha 2x10 | Tibial anterior 2x15 | Core 2 séries",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-02",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w16-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
+              "durationMinutes": 52,
+              "distanceMeters": 8000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-03",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w16-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-04",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w16-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 30 km",
+              "description": "Ensaio geral: 12 km leves + 10 km a 5:38/km + 8 km leves. Mesmos tênis, roupa e nutrição da prova.",
+              "durationMinutes": 189,
+              "distanceMeters": 30000,
+              "primaryZone": "Z2 + MP",
+              "rpe": 6,
+              "completed": false,
+              "humanReadable": "Ensaio geral: 12 km leves + 10 km a 5:38/km + 8 km leves. Mesmos tênis, roupa e nutrição da prova. Total: 30 km.",
+              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 7.2,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 6.2,
+            "km": 58
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 1.1
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 17,
+      "startDate": "2027-04-05",
+      "endDate": "2027-04-11",
+      "phase": "Polimento",
+      "focus": "Polimento 1: volume ~72%, intensidade mantida",
+      "targetHours": 5.1,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-04-05",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w17-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Prevenção leve (20 min)",
+              "description": "Manutenção leve, sem nenhuma dor muscular residual.",
+              "durationMinutes": 20,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-06",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w17-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Ritmo de maratona (polimento)",
+              "description": "Ritmo de maratona (polimento). 2 x 2 km a 5:38/km, 1 km leve entre os blocos. Total do treino: 9 km.",
+              "durationMinutes": 56,
+              "distanceMeters": 9000,
+              "primaryZone": "MP",
+              "rpe": 6,
+              "completed": false,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 2 x 2 km a 5:38/km, 1 km leve entre os blocos\nVolta à calma: 1,5 km bem leves\nTotal: 9 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-07",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w17-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 47,
+              "distanceMeters": 7000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-08",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w17-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força muito leve (20 min)",
+              "description": "Manutenção leve para chegar com pernas frescas.",
+              "durationMinutes": 20,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo 2x10 | Panturrilha 2x10 | Core 2 séries. Sem cargas pesadas e sem dor muscular residual",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-09",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w17-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "6 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 39,
+              "distanceMeters": 6000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "6 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-10",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w17-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-11",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w17-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 20 km",
+              "description": "16 km leves + 4 km a 5:38/km.",
+              "durationMinutes": 126,
+              "distanceMeters": 20000,
+              "primaryZone": "Z2 + MP",
+              "rpe": 6,
+              "completed": false,
+              "humanReadable": "16 km leves + 4 km a 5:38/km. Total: 20 km.",
+              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.1,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 4.5,
+            "km": 42
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 0.7
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 18,
+      "startDate": "2027-04-12",
+      "endDate": "2027-04-18",
+      "phase": "Polimento",
+      "focus": "Polimento 2: volume ~55%, pernas frescas",
+      "targetHours": 4.1,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-04-12",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w18-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Prevenção leve (20 min)",
+              "description": "Manutenção leve, sem nenhuma dor muscular residual.",
+              "durationMinutes": 20,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo unilateral 3x10 | Abdução de quadril deitado de lado 3x12 | Caminhada lateral com mini-band 2x12 passos | Elevação de panturrilha em pé 3x15 | Dorsiflexão (tibial anterior) na parede 2x20 | Dead bug 2x12 | Prancha lateral 2x30 s cada lado",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-13",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w18-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Ritmo de maratona (curto)",
+              "description": "Ritmo de maratona (curto). 3 km contínuos a 5:38/km: sentir o ritmo, sem forçar. Total do treino: 8 km.",
+              "durationMinutes": 50,
+              "distanceMeters": 8000,
+              "primaryZone": "MP",
+              "rpe": 6,
+              "completed": false,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 3 km contínuos a 5:38/km: sentir o ritmo, sem forçar\nVolta à calma: 2 km bem leves\nTotal: 8 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-14",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w18-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-15",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w18-thu-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Força muito leve (20 min)",
+              "description": "Manutenção leve para chegar com pernas frescas.",
+              "durationMinutes": 20,
+              "rpe": 5,
+              "humanReadable": "Ponte de glúteo 2x10 | Panturrilha 2x10 | Core 2 séries. Sem cargas pesadas e sem dor muscular residual",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-16",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w18-fri-run",
+              "sport": "run",
+              "type": "endurance",
+              "name": "Corrida aeróbica leve",
+              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
+              "durationMinutes": 32,
+              "distanceMeters": 5000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:10",
+                "high": "6:40"
+              },
+              "humanReadable": "5 km leves (6:10–6:40/km)."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-17",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w18-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total ou mobilidade leve (10-15 min). Se estiver bem, 30-40 min de bike leve ou piscina são opcionais (sem impacto).",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-18",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w18-sun-long",
+              "sport": "run",
+              "type": "long",
+              "name": "Longão 13 km",
+              "description": "Longão curto e leve, pernas soltas.",
+              "durationMinutes": 82,
+              "distanceMeters": 13000,
+              "primaryZone": "Z2",
+              "rpe": 4,
+              "completed": false,
+              "targetPace": {
+                "low": "6:15",
+                "high": "6:45"
+              },
+              "humanReadable": "Longão curto e leve, pernas soltas. Total: 13 km."
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 4.1,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 3.4,
+            "km": 32
+          },
+          "strength": {
+            "sessions": 2,
+            "hours": 0.7
+          }
+        }
+      }
+    },
+    {
+      "weekNumber": 19,
+      "startDate": "2027-04-19",
+      "endDate": "2027-04-25",
+      "phase": "Polimento",
+      "focus": "Semana da prova: frescor, sono e nutrição",
+      "targetHours": 5.8,
+      "isRecoveryWeek": false,
+      "days": [
+        {
+          "date": "2027-04-19",
+          "dayOfWeek": "Monday",
+          "workouts": [
+            {
+              "id": "w19-mon-str",
+              "sport": "strength",
+              "type": "endurance",
+              "name": "Mobilidade (15 min)",
+              "description": "Mobilidade e ativação leve, sem fadiga.",
+              "durationMinutes": 15,
+              "rpe": 5,
+              "humanReadable": "Mobilidade de quadril, tornozelo e panturrilha + 2 séries de ponte de glúteo e core",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-20",
+          "dayOfWeek": "Tuesday",
+          "workouts": [
+            {
+              "id": "w19-tue-run",
+              "sport": "run",
+              "type": "tempo",
+              "name": "Ativação pré-prova",
+              "description": "Ativação pré-prova. 2 km a 5:38/km no meio do treino + 4 strides ao final. Total do treino: 5 km.",
+              "durationMinutes": 31,
+              "distanceMeters": 5000,
+              "primaryZone": "MP",
+              "rpe": 5,
+              "completed": false,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 km a 5:38/km no meio do treino + 4 strides ao final\nVolta à calma: 1 km bem leves\nTotal: 5 km"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-21",
+          "dayOfWeek": "Wednesday",
+          "workouts": [
+            {
+              "id": "w19-wed-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Corrida de recuperação",
+              "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
+              "durationMinutes": 40,
+              "distanceMeters": 6000,
+              "primaryZone": "Z1-Z2",
+              "rpe": 3,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-22",
+          "dayOfWeek": "Thursday",
+          "workouts": [
+            {
+              "id": "w19-thu-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso total. Hidrate-se, durma bem e organize o equipamento da prova.",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-23",
+          "dayOfWeek": "Friday",
+          "workouts": [
+            {
+              "id": "w19-fri-run",
+              "sport": "run",
+              "type": "recovery",
+              "name": "Shakeout pré-prova",
+              "description": "4 km muito leves + 4 strides curtos para ativar. Sem fadiga.",
+              "durationMinutes": 27,
+              "distanceMeters": 4000,
+              "primaryZone": "Z1",
+              "rpe": 2,
+              "completed": false,
+              "targetPace": {
+                "low": "6:30",
+                "high": "7:00"
+              },
+              "humanReadable": "4 km muito leves (6:30–7:00/km) + 4 x 15 s de strides relaxados. Retire o kit (número/chip) hoje."
+            }
+          ]
+        },
+        {
+          "date": "2027-04-24",
+          "dayOfWeek": "Saturday",
+          "workouts": [
+            {
+              "id": "w19-sat-rest",
+              "sport": "rest",
+              "type": "rest",
+              "name": "Descanso",
+              "description": "Descanso. Caminhada leve, carboidrato em todas as refeições, dormir cedo. Prepare roupa, gel e número.",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "date": "2027-04-25",
+          "dayOfWeek": "Sunday",
+          "workouts": [
+            {
+              "id": "w19-sun-race",
+              "sport": "race",
+              "type": "race",
+              "name": "Maratona de Madri 🇪🇸",
+              "description": "Zurich Rock ’n’ Roll Running Series Madrid – 42,195 km. Meta: abaixo de 4:00:00 (ritmo 5:38–5:40/km).",
+              "durationMinutes": 238,
+              "distanceMeters": 42195,
+              "primaryZone": "MP",
+              "rpe": 7,
+              "targetPace": {
+                "low": "5:36",
+                "high": "5:42"
+              },
+              "humanReadable": "Km 1–5: 5:45–5:50/km (largada cheia, segure)\nKm 5–30: 5:38–5:40/km, constante\nKm 30–42: segure o ritmo; só acelere nos últimos 2 km se sobrar\nPasse na meia em ~1:59–2:00",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "totalHours": 5.8,
+        "bySport": {
+          "run": {
+            "sessions": 4,
+            "hours": 5.6,
+            "km": 57.2
+          },
+          "strength": {
+            "sessions": 1,
+            "hours": 0.2
+          }
+        }
+      }
+    }
+  ],
+  "raceStrategy": {
+    "event": {
+      "name": "Maratona de Madri",
+      "date": "2027-04-25",
+      "type": "marathon",
+      "distances": {
+        "run": 42.195
+      }
+    },
+    "pacing": {
+      "run": {
+        "targetPace": "5:38–5:40/km (meta: 3:58–3:59)",
+        "targetHR": "Sem dados de FC: guie-se por esforço (RPE 6-7/10). Se tiver FC, fique abaixo de 85-88% do LTHR (definido no teste da semana 6)",
+        "notes": "Sub-4:00 exige 5:41/km; a meta de 5:38–5:40 dá ~1-2 min de margem. Km 1-5 em 5:45–5:50 (largada cheia). Percurso ondulado (~370 m de ganho): nas subidas ajuste o ESFORÇO, não o ritmo, e recupere nas descidas. Passagem na meia em ~1:59–2:00. A prova começa no km 30."
+      }
+    },
+    "nutrition": {
+      "preRace": "3 h antes: 100-150 g de carboidrato (pão branco, arroz, aveia, banana; pouca fibra e gordura). 30 min antes: goles de isotônico. Cafeína opcional (3 mg/kg), só se já testada nos longões.",
+      "during": {
+        "carbsPerHour": 60,
+        "fluidPerHour": "500-700 ml",
+        "products": [
+          "Gel de carboidrato (25-30 g), 1º aos 40 min e depois a cada 30-35 min",
+          "Isotônico nos postos",
+          "Água nos postos alternados"
+        ]
+      },
+      "notes": "Teste exatamente o mesmo gel/isotônico nos longões de 18 km em diante, subindo de 45 para 60 g/h. Nada novo no dia da prova. Em clima ameno, reduza líquido se não estiver suando muito."
+    },
+    "taper": {
+      "startDate": "2027-04-05",
+      "volumeReduction": 28,
+      "notes": "Três semanas: ~72% (sem. 17), ~55% (sem. 18) e semana da prova. Mantenha o ritmo de maratona em doses curtas e reduza só o volume. Estar um pouco 'inquieto' é normal: não compense com treinos extras."
+    },
+    "raceDay": {
+      "wakeUpTime": "Cerca de 3 h antes da largada (confirme o horário oficial)",
+      "preRaceMeal": "Café da manhã testado nos longões: pão/aveia/banana, ~100-150 g de carboidrato",
+      "warmUp": "5-8 min de caminhada/trote leve + 3-4 strides curtos; entre no seu corral com antecedência",
+      "mentalCues": [
+        "Km 1-10: segure. Quem corre devagar no começo, vence no final",
+        "Corra o quilômetro em que você está",
+        "Nas subidas, esforço constante; nas descidas, relaxe",
+        "Km 30: a prova começa. Postura, passada curta, próximo posto"
+      ]
+    }
+  }
+}
