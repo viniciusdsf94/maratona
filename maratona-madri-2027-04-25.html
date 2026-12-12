@@ -110,12 +110,20 @@ ${a.join(`
       {
         "sport": "run",
         "evidence": "Boa velocidade para o volume: 5K 23:06, 10K 51:23 e meia 1:53:49"
+      },
+      {
+        "sport": "run",
+        "evidence": "Sustenta FC estável em esforço forte: ~181-184 bpm por ~10 km (10K em 51:23) e ~177 bpm na meia"
       }
     ],
     "limiters": [
       {
         "sport": "run",
         "evidence": "Volume e regularidade: média de ~31 km/semana nas últimas 8 semanas (pico de 43 km); registro de 'quebra' num longão de 21 km"
+      },
+      {
+        "sport": "run",
+        "evidence": "Deriva cardíaca no calor: longão de 17 km a 6:26/km começou com FC ~150 e terminou em ~179 (média 170)"
       }
     ],
     "constraints": [
@@ -123,54 +131,94 @@ ${a.join(`
       "Canelite ocasional",
       "4 dias de corrida por semana",
       "Treino em clima quente e úmido (Rio) para prova em clima ameno (Madri)",
-      "Zonas baseadas em ritmo e provas recentes (sem dados de FC): validar no teste da semana 6"
+      "Zonas de FC estimadas a partir de provas e treinos fortes no Strava (LTHR ~180 bpm; FC máx. informada ~195): validar no teste da semana 6"
     ]
   },
   "zones": {
     "run": {
+      "hr": {
+        "lthr": 180,
+        "zones": [
+          {
+            "zone": 1,
+            "name": "Recuperação",
+            "percentLow": 0,
+            "percentHigh": 81,
+            "hrLow": 0,
+            "hrHigh": 146
+          },
+          {
+            "zone": 2,
+            "name": "Aeróbico (dias leves)",
+            "percentLow": 81,
+            "percentHigh": 89,
+            "hrLow": 146,
+            "hrHigh": 160
+          },
+          {
+            "zone": 3,
+            "name": "Tempo / moderado",
+            "percentLow": 90,
+            "percentHigh": 93,
+            "hrLow": 161,
+            "hrHigh": 167
+          },
+          {
+            "zone": 4,
+            "name": "Sub-limiar (ritmo de maratona, tempo)",
+            "percentLow": 94,
+            "percentHigh": 99,
+            "hrLow": 168,
+            "hrHigh": 178
+          },
+          {
+            "zone": 5,
+            "name": "Limiar e acima (intervalos, 10K)",
+            "percentLow": 100,
+            "percentHigh": 108,
+            "hrLow": 179,
+            "hrHigh": 195
+          }
+        ]
+      },
       "pace": {
-        "thresholdPace": "5:12/km",
+        "thresholdPace": "5:12",
         "thresholdPaceSeconds": 312,
         "zones": [
           {
-            "zone": "R",
-            "name": "Recuperação",
-            "pace": "6:40–7:00/km",
-            "paceSeconds": 410
-          },
-          {
             "zone": "E",
-            "name": "Fácil (Z2)",
-            "pace": "6:10–6:40/km",
-            "paceSeconds": 385
+            "name": "Fácil: guie-se pela FC (146–160); ~6:20–7:00/km",
+            "pace": "6:40",
+            "paceSeconds": 400
           },
           {
             "zone": "M",
-            "name": "Ritmo de maratona",
-            "pace": "5:36–5:42/km (alvo 5:38)",
+            "name": "Ritmo de maratona (alvo 5:38/km; FC ~168–175)",
+            "pace": "5:38",
             "paceSeconds": 338
           },
           {
             "zone": "T",
-            "name": "Limiar",
-            "pace": "5:10–5:18/km",
+            "name": "Limiar (5:10–5:18/km; FC ~176–182)",
+            "pace": "5:12",
             "paceSeconds": 312
           },
           {
             "zone": "I",
-            "name": "Intervalado (VO2máx)",
-            "pace": "4:50–4:55/km",
+            "name": "Intervalado (~4:50–4:55/km)",
+            "pace": "4:52",
             "paceSeconds": 292
           },
           {
-            "zone": "Rep",
-            "name": "Repetição/strides",
-            "pace": "4:35–4:45/km",
+            "zone": "R",
+            "name": "Repetição/strides (~4:35–4:45/km)",
+            "pace": "4:38",
             "paceSeconds": 278
           }
         ]
       }
-    }
+    },
+    "maxHR": 195
   },
   "phases": [
     {
@@ -179,8 +227,8 @@ ${a.join(`
       "endWeek": 6,
       "focus": "Retomada segura e base aeróbica, com o joelho sob controle",
       "weeklyHoursRange": {
-        "low": 4.0,
-        "high": 5.2
+        "low": 4.1,
+        "high": 5.4
       },
       "keyWorkouts": [
         "Longão leve progressivo (11 → 16 km)",
@@ -199,8 +247,8 @@ ${a.join(`
       "endWeek": 12,
       "focus": "Aumentar volume, limiar e primeiro contato com o ritmo de maratona",
       "weeklyHoursRange": {
-        "low": 4.5,
-        "high": 6.5
+        "low": 4.7,
+        "high": 6.7
       },
       "keyWorkouts": [
         "Subidas curtas (semana 7)",
@@ -219,8 +267,8 @@ ${a.join(`
       "endWeek": 16,
       "focus": "Especificidade de maratona: ritmo de prova em fadiga",
       "weeklyHoursRange": {
-        "low": 6.4,
-        "high": 7.2
+        "low": 6.7,
+        "high": 7.6
       },
       "keyWorkouts": [
         "Longões com 4-10 km a 5:38/km",
@@ -239,8 +287,8 @@ ${a.join(`
       "endWeek": 19,
       "focus": "Reduzir volume mantendo intensidade; chegar descansado",
       "weeklyHoursRange": {
-        "low": 4.1,
-        "high": 5.8
+        "low": 4.2,
+        "high": 5.9
       },
       "keyWorkouts": [
         "Ritmo de maratona em doses curtas",
@@ -261,7 +309,7 @@ ${a.join(`
       "endDate": "2026-12-20",
       "phase": "Base",
       "focus": "Retomada segura: volume baixo, tudo fácil, joelho em observação",
-      "targetHours": 4.2,
+      "targetHours": 4.4,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -290,17 +338,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida leve + strides",
-              "description": "7 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando.",
-              "durationMinutes": 46,
+              "description": "7 km leves (FC 146–160, ~6:20–7:00/km) com strides ao final. 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando.",
+              "durationMinutes": 48,
               "distanceMeters": 7000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando"
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados (em grama/terra se possível), 60 s caminhando",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -314,17 +367,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 34,
+              "durationMinutes": 36,
               "distanceMeters": 5000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
+              },
+              "targetHR": {
+                "low": 125,
+                "high": 152
               },
               "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -354,17 +411,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 32,
+              "description": "5 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 34,
               "distanceMeters": 5000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "5 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "5 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -392,26 +454,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 11 km",
               "description": "Longão leve: ritmo de conversa, caminhe 1 min a cada 25 min se o joelho pedir.",
-              "durationMinutes": 69,
+              "durationMinutes": 74,
               "distanceMeters": 11000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve: ritmo de conversa, caminhe 1 min a cada 25 min se o joelho pedir. Total: 11 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve: ritmo de conversa, caminhe 1 min a cada 25 min se o joelho pedir. Total: 11 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.2,
+        "totalHours": 4.4,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.0,
+            "hours": 3.2,
             "km": 28
           },
           "strength": {
@@ -427,7 +494,7 @@ ${a.join(`
       "endDate": "2026-12-27",
       "phase": "Base",
       "focus": "Consolidar rotina; primeiros estímulos curtos de ritmo",
-      "targetHours": 4.4,
+      "targetHours": 4.5,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -457,17 +524,17 @@ ${a.join(`
               "type": "intervals",
               "name": "Fartlek leve",
               "description": "Fartlek leve. 6 x 1 min em esforço de 10K (~5:00/km), 2 min trote leve entre os tiros. Total do treino: 7 km.",
-              "durationMinutes": 43,
+              "durationMinutes": 45,
               "distanceMeters": 7000,
-              "primaryZone": "Z4",
+              "primaryZone": "Z5",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "4:55",
                 "high": "5:05"
               },
-              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 6 x 1 min em esforço de 10K (~5:00/km), 2 min trote leve entre os tiros\nVolta à calma: 1,5 km bem leves\nTotal: 7 km",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "humanReadable": "Aquecimento: 2,5 km leves (FC ≤ 160)\nPrincipal: 6 x 1 min em esforço de 10K (~5:00/km), 2 min trote leve entre os tiros\nVolta à calma: 1,5 km bem leves\nTotal: 7 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco."
             }
           ]
         },
@@ -481,17 +548,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 34,
+              "durationMinutes": 36,
               "distanceMeters": 5000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
+              },
+              "targetHR": {
+                "low": 125,
+                "high": 152
               },
               "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -521,17 +592,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "6 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 39,
+              "description": "6 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 41,
               "distanceMeters": 6000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "6 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "6 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -559,26 +635,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 12 km",
               "description": "Longão leve em ritmo de conversa.",
-              "durationMinutes": 76,
+              "durationMinutes": 80,
               "distanceMeters": 12000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve em ritmo de conversa. Total: 12 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 12 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.4,
+        "totalHours": 4.5,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.2,
+            "hours": 3.4,
             "km": 30
           },
           "strength": {
@@ -594,7 +675,7 @@ ${a.join(`
       "endDate": "2027-01-03",
       "phase": "Base",
       "focus": "Base aeróbica + tempo introdutório",
-      "targetHours": 4.7,
+      "targetHours": 4.9,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -624,17 +705,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Tempo introdutório",
               "description": "Tempo introdutório. 3 x 6 min a ~5:20/km (confortavelmente forte), 2 min trote entre as repetições. Total do treino: 8 km.",
-              "durationMinutes": 50,
+              "durationMinutes": 51,
               "distanceMeters": 8000,
-              "primaryZone": "Z3",
+              "primaryZone": "Z4",
               "rpe": 6,
               "completed": false,
               "targetPace": {
                 "low": "5:15",
                 "high": "5:25"
               },
-              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 3 x 6 min a ~5:20/km (confortavelmente forte), 2 min trote entre as repetições\nVolta à calma: 1,5 km bem leves\nTotal: 8 km",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "targetHR": {
+                "low": 172,
+                "high": 178
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (FC ≤ 160)\nPrincipal: 3 x 6 min a ~5:20/km (confortavelmente forte), 2 min trote entre as repetições | FC alvo: 172–178 bpm\nVolta à calma: 1,5 km bem leves\nTotal: 8 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco."
             }
           ]
         },
@@ -648,17 +733,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
+              },
+              "targetHR": {
+                "low": 125,
+                "high": 152
               },
               "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -688,17 +777,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "6 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 39,
+              "description": "6 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 41,
               "distanceMeters": 6000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "6 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "6 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -726,26 +820,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 13 km",
               "description": "Longão leve em ritmo de conversa.",
-              "durationMinutes": 82,
+              "durationMinutes": 87,
               "distanceMeters": 13000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve em ritmo de conversa. Total: 13 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 13 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.7,
+        "totalHours": 4.9,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.5,
+            "hours": 3.7,
             "km": 33
           },
           "strength": {
@@ -761,7 +860,7 @@ ${a.join(`
       "endDate": "2027-01-10",
       "phase": "Base",
       "focus": "Semana de recuperação (absorver a carga)",
-      "targetHours": 4.0,
+      "targetHours": 4.1,
       "isRecoveryWeek": true,
       "days": [
         {
@@ -790,17 +889,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida leve + strides",
-              "description": "6 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
-              "durationMinutes": 39,
+              "description": "6 km leves (FC 146–160, ~6:20–7:00/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 41,
               "distanceMeters": 6000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 6 km\nFinal: 6 x 20 s de strides relaxados"
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 6 km\nFinal: 6 x 20 s de strides relaxados",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -814,16 +918,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 34,
+              "durationMinutes": 36,
               "distanceMeters": 5000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -853,17 +962,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 32,
+              "description": "5 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 34,
               "distanceMeters": 5000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "5 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "5 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -891,26 +1005,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão de recuperação 10 km",
               "description": "Longão curto de recuperação, bem leve.",
-              "durationMinutes": 63,
+              "durationMinutes": 67,
               "distanceMeters": 10000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão curto de recuperação, bem leve. Total: 10 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão curto de recuperação, bem leve. Total: 10 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.0,
+        "totalHours": 4.1,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 2.8,
+            "hours": 3.0,
             "km": 26
           },
           "strength": {
@@ -926,7 +1045,7 @@ ${a.join(`
       "endDate": "2027-01-17",
       "phase": "Base",
       "focus": "Aumentar volume; primeiro bloco de limiar",
-      "targetHours": 4.9,
+      "targetHours": 5.1,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -956,17 +1075,21 @@ ${a.join(`
               "type": "threshold",
               "name": "Limiar em blocos",
               "description": "Limiar em blocos. 2 x 10 min a ~5:15/km (ritmo de limiar), 3 min trote entre os blocos. Total do treino: 8 km.",
-              "durationMinutes": 50,
+              "durationMinutes": 51,
               "distanceMeters": 8000,
-              "primaryZone": "Z4",
+              "primaryZone": "Z4-Z5",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:10",
                 "high": "5:18"
               },
-              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 x 10 min a ~5:15/km (ritmo de limiar), 3 min trote entre os blocos\nVolta à calma: 1,7 km bem leves\nTotal: 8 km",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "targetHR": {
+                "low": 176,
+                "high": 182
+              },
+              "humanReadable": "Aquecimento: 2 km leves (FC ≤ 160)\nPrincipal: 2 x 10 min a ~5:15/km (ritmo de limiar), 3 min trote entre os blocos | FC alvo: 176–182 bpm\nVolta à calma: 1,7 km bem leves\nTotal: 8 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco."
             }
           ]
         },
@@ -980,16 +1103,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1019,17 +1147,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "7 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 46,
+              "description": "7 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 48,
               "distanceMeters": 7000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "7 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "7 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1057,26 +1190,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 14 km",
               "description": "Longão leve em ritmo de conversa.",
-              "durationMinutes": 88,
+              "durationMinutes": 94,
               "distanceMeters": 14000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve em ritmo de conversa. Total: 14 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve em ritmo de conversa. Total: 14 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.9,
+        "totalHours": 5.1,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.7,
+            "hours": 3.9,
             "km": 35
           },
           "strength": {
@@ -1092,7 +1230,7 @@ ${a.join(`
       "endDate": "2027-01-24",
       "phase": "Base",
       "focus": "Teste de limiar (30 min) para validar as zonas",
-      "targetHours": 5.2,
+      "targetHours": 5.4,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -1121,17 +1259,18 @@ ${a.join(`
               "sport": "run",
               "type": "threshold",
               "name": "Teste de limiar 30 min",
-              "description": "Teste de limiar 30 min. 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média = seu LTHR. Total do treino: 9 km.",
-              "durationMinutes": 56,
+              "description": "Teste de limiar 30 min. 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média dos últimos 20 min = seu LTHR (estimativa atual com seus dados: ~180 bpm). Total do treino: 9 km.",
+              "durationMinutes": 58,
               "distanceMeters": 9000,
-              "primaryZone": "Z4-Z5",
+              "primaryZone": "Z5",
               "rpe": 8,
               "completed": false,
               "targetPace": {
                 "low": "5:10",
                 "high": "5:20"
               },
-              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média = seu LTHR\nVolta à calma: 1,3 km bem leves\nTotal: 9 km"
+              "humanReadable": "Aquecimento: 2 km leves (FC ≤ 160)\nPrincipal: 30 min no esforço máximo sustentável e constante (~5:15/km). Anote ritmo médio e FC média (se tiver relógio): a FC média dos últimos 20 min = seu LTHR (estimativa atual com seus dados: ~180 bpm)\nVolta à calma: 1,3 km bem leves\nTotal: 9 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -1145,16 +1284,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1184,17 +1328,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "7 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 46,
+              "description": "7 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 48,
               "distanceMeters": 7000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "7 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "7 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1222,26 +1371,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 16 km",
               "description": "Longão leve; ritmo constante, sem acelerar.",
-              "durationMinutes": 101,
+              "durationMinutes": 107,
               "distanceMeters": 16000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve; ritmo constante, sem acelerar. Total: 16 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve; ritmo constante, sem acelerar. Total: 16 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 5.2,
+        "totalHours": 5.4,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 4.0,
+            "hours": 4.3,
             "km": 38
           },
           "strength": {
@@ -1257,7 +1411,7 @@ ${a.join(`
       "endDate": "2027-01-31",
       "phase": "Desenvolvimento",
       "focus": "Subidas curtas (percurso de Madri tem ~370 m de ganho)",
-      "targetHours": 5.6,
+      "targetHours": 5.9,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -1287,13 +1441,13 @@ ${a.join(`
               "type": "hills",
               "name": "Subidas curtas",
               "description": "Subidas curtas. 6 x 45 s em subida suave (4-5%), esforço de 5K (forte, mas controlado); desça caminhando/trotando. Só faça se o joelho estiver tranquilo. Total do treino: 9 km.",
-              "durationMinutes": 56,
+              "durationMinutes": 58,
               "distanceMeters": 9000,
               "primaryZone": "Z5",
               "rpe": 8,
               "completed": false,
-              "humanReadable": "Aquecimento: 4 km leves (6:15–6:45/km)\nPrincipal: 6 x 45 s em subida suave (4-5%), esforço de 5K (forte, mas controlado); desça caminhando/trotando. Só faça se o joelho estiver tranquilo\nVolta à calma: 3 km bem leves\nTotal: 9 km",
-              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico."
+              "humanReadable": "Aquecimento: 4 km leves (FC ≤ 160)\nPrincipal: 6 x 45 s em subida suave (4-5%), esforço de 5K (forte, mas controlado); desça caminhando/trotando. Só faça se o joelho estiver tranquilo\nVolta à calma: 3 km bem leves\nTotal: 9 km",
+              "notes": "Joelho inchou ou doeu durante/depois? Pare, troque por bike/piscina/elíptico e NÃO compense o treino perdido. Dor/inchaço por mais de 48 h: procure o médico. A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco."
             }
           ]
         },
@@ -1307,16 +1461,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 47,
+              "durationMinutes": 50,
               "distanceMeters": 7000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1346,17 +1505,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1384,26 +1548,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 17 km",
               "description": "Longão leve; hidrate bem (calor do Rio).",
-              "durationMinutes": 107,
+              "durationMinutes": 114,
               "distanceMeters": 17000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve; hidrate bem (calor do Rio). Total: 17 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve; hidrate bem (calor do Rio). Total: 17 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 5.6,
+        "totalHours": 5.9,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 4.4,
+            "hours": 4.6,
             "km": 41
           },
           "strength": {
@@ -1419,7 +1588,7 @@ ${a.join(`
       "endDate": "2027-02-07",
       "phase": "Desenvolvimento",
       "focus": "Semana de recuperação",
-      "targetHours": 4.5,
+      "targetHours": 4.7,
       "isRecoveryWeek": true,
       "days": [
         {
@@ -1448,17 +1617,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida leve + strides",
-              "description": "7 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
-              "durationMinutes": 46,
+              "description": "7 km leves (FC 146–160, ~6:20–7:00/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 48,
               "distanceMeters": 7000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados"
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 7 km\nFinal: 6 x 20 s de strides relaxados",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1472,16 +1646,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (5 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 34,
+              "durationMinutes": 36,
               "distanceMeters": 5000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "5 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1511,17 +1690,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 32,
+              "description": "5 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 34,
               "distanceMeters": 5000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "5 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "5 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1549,26 +1733,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão de recuperação 13 km",
               "description": "Longão de recuperação, bem leve.",
-              "durationMinutes": 82,
+              "durationMinutes": 87,
               "distanceMeters": 13000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão de recuperação, bem leve. Total: 13 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão de recuperação, bem leve. Total: 13 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.5,
+        "totalHours": 4.7,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.2,
+            "hours": 3.4,
             "km": 30
           },
           "strength": {
@@ -1584,7 +1773,7 @@ ${a.join(`
       "endDate": "2027-02-14",
       "phase": "Desenvolvimento",
       "focus": "Limiar em intervalos + longão com nutrição",
-      "targetHours": 5.8,
+      "targetHours": 6.1,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -1614,16 +1803,21 @@ ${a.join(`
               "type": "threshold",
               "name": "Cruise intervals",
               "description": "Cruise intervals. 3 x 2 km a ~5:15/km, 2 min trote entre as repetições. Total do treino: 10 km.",
-              "durationMinutes": 62,
+              "durationMinutes": 64,
               "distanceMeters": 10000,
-              "primaryZone": "Z4",
+              "primaryZone": "Z4-Z5",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:10",
                 "high": "5:18"
               },
-              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote entre as repetições\nVolta à calma: 1,4 km bem leves\nTotal: 10 km"
+              "targetHR": {
+                "low": 176,
+                "high": 182
+              },
+              "humanReadable": "Aquecimento: 2 km leves (FC ≤ 160)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote entre as repetições | FC alvo: 176–182 bpm\nVolta à calma: 1,4 km bem leves\nTotal: 10 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -1637,16 +1831,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 47,
+              "durationMinutes": 50,
               "distanceMeters": 7000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1676,17 +1875,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1714,26 +1918,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 18 km",
               "description": "Longão leve + treino de nutrição: gel/carboidrato a cada 40 min.",
-              "durationMinutes": 113,
+              "durationMinutes": 121,
               "distanceMeters": 18000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve + treino de nutrição: gel/carboidrato a cada 40 min. Total: 18 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve + treino de nutrição: gel/carboidrato a cada 40 min. Total: 18 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 5.8,
+        "totalHours": 6.1,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 4.6,
+            "hours": 4.8,
             "km": 43
           },
           "strength": {
@@ -1749,7 +1958,7 @@ ${a.join(`
       "endDate": "2027-02-21",
       "phase": "Desenvolvimento",
       "focus": "Tempo contínuo; primeiro longão de 21 km",
-      "targetHours": 6.1,
+      "targetHours": 6.4,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -1779,16 +1988,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Tempo contínuo",
               "description": "Tempo contínuo. 25 min contínuos a ~5:15-5:20/km. Total do treino: 10 km.",
-              "durationMinutes": 62,
+              "durationMinutes": 64,
               "distanceMeters": 10000,
-              "primaryZone": "Z3-Z4",
+              "primaryZone": "Z4",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:12",
                 "high": "5:20"
               },
-              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 25 min contínuos a ~5:15-5:20/km\nVolta à calma: 2,2 km bem leves\nTotal: 10 km"
+              "targetHR": {
+                "low": 172,
+                "high": 178
+              },
+              "humanReadable": "Aquecimento: 3 km leves (FC ≤ 160)\nPrincipal: 25 min contínuos a ~5:15-5:20/km | FC alvo: 172–178 bpm\nVolta à calma: 2,2 km bem leves\nTotal: 10 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -1802,16 +2016,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 47,
+              "durationMinutes": 50,
               "distanceMeters": 7000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1841,17 +2060,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -1879,26 +2103,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 21 km",
               "description": "Primeiro longão de 21 km: leve; carboidrato 45-60 g/h para treinar o intestino.",
-              "durationMinutes": 132,
+              "durationMinutes": 141,
               "distanceMeters": 21000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Primeiro longão de 21 km: leve; carboidrato 45-60 g/h para treinar o intestino. Total: 21 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Primeiro longão de 21 km: leve; carboidrato 45-60 g/h para treinar o intestino. Total: 21 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 6.1,
+        "totalHours": 6.4,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 4.9,
+            "hours": 5.2,
             "km": 46
           },
           "strength": {
@@ -1914,7 +2143,7 @@ ${a.join(`
       "endDate": "2027-02-28",
       "phase": "Desenvolvimento",
       "focus": "Primeiro contato com o ritmo de maratona (5:38/km)",
-      "targetHours": 6.5,
+      "targetHours": 6.7,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -1944,16 +2173,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Ritmo de maratona",
               "description": "Ritmo de maratona. 2 x 3 km a 5:38/km (ritmo de prova), 1 km leve entre os blocos. Total do treino: 11 km.",
-              "durationMinutes": 68,
+              "durationMinutes": 70,
               "distanceMeters": 11000,
-              "primaryZone": "MP",
+              "primaryZone": "Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "targetPace": {
                 "low": "5:36",
                 "high": "5:42"
               },
-              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 2 x 3 km a 5:38/km (ritmo de prova), 1 km leve entre os blocos\nVolta à calma: 1,5 km bem leves\nTotal: 11 km"
+              "targetHR": {
+                "low": 168,
+                "high": 175
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (FC ≤ 160)\nPrincipal: 2 x 3 km a 5:38/km (ritmo de prova), 1 km leve entre os blocos | FC alvo: 168–175 bpm\nVolta à calma: 1,5 km bem leves\nTotal: 11 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -1967,16 +2201,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 54,
+              "durationMinutes": 57,
               "distanceMeters": 8000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2006,17 +2245,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2044,26 +2288,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 22 km",
               "description": "Longão leve; testar o gel e o isotônico que serão usados na prova.",
-              "durationMinutes": 139,
+              "durationMinutes": 147,
               "distanceMeters": 22000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve; testar o gel e o isotônico que serão usados na prova. Total: 22 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve; testar o gel e o isotônico que serão usados na prova. Total: 22 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 6.5,
+        "totalHours": 6.7,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 5.2,
+            "hours": 5.5,
             "km": 49
           },
           "strength": {
@@ -2079,7 +2328,7 @@ ${a.join(`
       "endDate": "2027-03-07",
       "phase": "Desenvolvimento",
       "focus": "Semana de recuperação",
-      "targetHours": 5.1,
+      "targetHours": 5.3,
       "isRecoveryWeek": true,
       "days": [
         {
@@ -2108,17 +2357,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida leve + strides",
-              "description": "8 km leves (6:10–6:40/km) com strides ao final. 6 x 20 s de strides relaxados.",
-              "durationMinutes": 52,
+              "description": "8 km leves (FC 146–160, ~6:20–7:00/km) com strides ao final. 6 x 20 s de strides relaxados.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 8 km\nFinal: 6 x 20 s de strides relaxados"
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Aquecimento: 1 km bem leve\nPrincipal: corrida leve até completar 8 km\nFinal: 6 x 20 s de strides relaxados",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2132,16 +2386,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2171,17 +2430,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "6 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 39,
+              "description": "6 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 41,
               "distanceMeters": 6000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "6 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "6 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2209,26 +2473,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão de recuperação 16 km",
               "description": "Longão de recuperação, leve.",
-              "durationMinutes": 101,
+              "durationMinutes": 107,
               "distanceMeters": 16000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão de recuperação, leve. Total: 16 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão de recuperação, leve. Total: 16 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 5.1,
+        "totalHours": 5.3,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.9,
+            "hours": 4.1,
             "km": 36
           },
           "strength": {
@@ -2244,7 +2513,7 @@ ${a.join(`
       "endDate": "2027-03-14",
       "phase": "Específica",
       "focus": "Limiar + longão com final em ritmo de prova",
-      "targetHours": 6.4,
+      "targetHours": 6.7,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -2274,16 +2543,21 @@ ${a.join(`
               "type": "threshold",
               "name": "Limiar em intervalos",
               "description": "Limiar em intervalos. 4 x 1,6 km a 5:10-5:15/km, 90 s trote entre as repetições. Total do treino: 11 km.",
-              "durationMinutes": 68,
+              "durationMinutes": 70,
               "distanceMeters": 11000,
-              "primaryZone": "Z4",
+              "primaryZone": "Z4-Z5",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:10",
                 "high": "5:15"
               },
-              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 4 x 1,6 km a 5:10-5:15/km, 90 s trote entre as repetições\nVolta à calma: 1,3 km bem leves\nTotal: 11 km"
+              "targetHR": {
+                "low": 176,
+                "high": 182
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (FC ≤ 160)\nPrincipal: 4 x 1,6 km a 5:10-5:15/km, 90 s trote entre as repetições | FC alvo: 176–182 bpm\nVolta à calma: 1,3 km bem leves\nTotal: 11 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -2297,16 +2571,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 54,
+              "durationMinutes": 57,
               "distanceMeters": 8000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2336,17 +2615,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2374,23 +2658,23 @@ ${a.join(`
               "type": "long",
               "name": "Longão 23 km",
               "description": "19 km leves + 4 km finais a 5:38/km (ritmo de prova).",
-              "durationMinutes": 145,
+              "durationMinutes": 154,
               "distanceMeters": 23000,
-              "primaryZone": "Z2 + MP",
+              "primaryZone": "Z2 + Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "humanReadable": "19 km leves + 4 km finais a 5:38/km (ritmo de prova). Total: 23 km.",
-              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+              "notes": "Trechos leves: FC 146–160 (~6:20–7:00/km; no calor, mais devagar). Trechos em ritmo de prova: 5:38/km (FC esperada 168–175). A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 6.4,
+        "totalHours": 6.7,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 5.3,
+            "hours": 5.6,
             "km": 50
           },
           "strength": {
@@ -2406,7 +2690,7 @@ ${a.join(`
       "endDate": "2027-03-21",
       "phase": "Específica",
       "focus": "Ritmo de maratona na terça; longão com estratégia de nutrição",
-      "targetHours": 6.7,
+      "targetHours": 7.0,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -2436,16 +2720,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Ritmo de maratona",
               "description": "Ritmo de maratona. 2 x 4 km a 5:38/km, 1 km leve entre os blocos. Total do treino: 12 km.",
-              "durationMinutes": 74,
+              "durationMinutes": 77,
               "distanceMeters": 12000,
-              "primaryZone": "MP",
+              "primaryZone": "Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "targetPace": {
                 "low": "5:36",
                 "high": "5:42"
               },
-              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 x 4 km a 5:38/km, 1 km leve entre os blocos\nVolta à calma: 1 km bem leves\nTotal: 12 km"
+              "targetHR": {
+                "low": 168,
+                "high": 175
+              },
+              "humanReadable": "Aquecimento: 2 km leves (FC ≤ 160)\nPrincipal: 2 x 4 km a 5:38/km, 1 km leve entre os blocos | FC alvo: 168–175 bpm\nVolta à calma: 1 km bem leves\nTotal: 12 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -2459,16 +2748,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 54,
+              "durationMinutes": 57,
               "distanceMeters": 8000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2498,17 +2792,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2536,26 +2835,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 25 km",
               "description": "Longão leve; 60 g de carboidrato por hora, exatamente como na prova.",
-              "durationMinutes": 158,
+              "durationMinutes": 168,
               "distanceMeters": 25000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão leve; 60 g de carboidrato por hora, exatamente como na prova. Total: 25 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão leve; 60 g de carboidrato por hora, exatamente como na prova. Total: 25 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 6.7,
+        "totalHours": 7.0,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 5.6,
+            "hours": 6.0,
             "km": 53
           },
           "strength": {
@@ -2571,7 +2875,7 @@ ${a.join(`
       "endDate": "2027-03-28",
       "phase": "Específica",
       "focus": "Tempo contínuo; longão com 8 km em ritmo de prova",
-      "targetHours": 7.0,
+      "targetHours": 7.4,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -2601,16 +2905,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Tempo contínuo",
               "description": "Tempo contínuo. 6 km contínuos a ~5:15-5:20/km. Total do treino: 12 km.",
-              "durationMinutes": 74,
+              "durationMinutes": 77,
               "distanceMeters": 12000,
-              "primaryZone": "Z3-Z4",
+              "primaryZone": "Z4",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:12",
                 "high": "5:20"
               },
-              "humanReadable": "Aquecimento: 3,5 km leves (6:15–6:45/km)\nPrincipal: 6 km contínuos a ~5:15-5:20/km\nVolta à calma: 2,5 km bem leves\nTotal: 12 km"
+              "targetHR": {
+                "low": 172,
+                "high": 178
+              },
+              "humanReadable": "Aquecimento: 3,5 km leves (FC ≤ 160)\nPrincipal: 6 km contínuos a ~5:15-5:20/km | FC alvo: 172–178 bpm\nVolta à calma: 2,5 km bem leves\nTotal: 12 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -2624,16 +2933,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 54,
+              "durationMinutes": 57,
               "distanceMeters": 8000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2663,17 +2977,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "9 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 58,
+              "description": "9 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 62,
               "distanceMeters": 9000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "9 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "9 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2701,23 +3020,23 @@ ${a.join(`
               "type": "long",
               "name": "Longão 27 km",
               "description": "15 km leves + 8 km a 5:38/km + 4 km leves.",
-              "durationMinutes": 170,
+              "durationMinutes": 181,
               "distanceMeters": 27000,
-              "primaryZone": "Z2 + MP",
+              "primaryZone": "Z2 + Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "humanReadable": "15 km leves + 8 km a 5:38/km + 4 km leves. Total: 27 km.",
-              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+              "notes": "Trechos leves: FC 146–160 (~6:20–7:00/km; no calor, mais devagar). Trechos em ritmo de prova: 5:38/km (FC esperada 168–175). A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 7.0,
+        "totalHours": 7.4,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 5.9,
+            "hours": 6.3,
             "km": 56
           },
           "strength": {
@@ -2733,7 +3052,7 @@ ${a.join(`
       "endDate": "2027-04-04",
       "phase": "Específica",
       "focus": "Semana de pico: ensaio geral de 30 km (10 km em ritmo de prova)",
-      "targetHours": 7.2,
+      "targetHours": 7.6,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -2763,16 +3082,21 @@ ${a.join(`
               "type": "threshold",
               "name": "Limiar curto",
               "description": "Limiar curto. 3 x 2 km a ~5:15/km, 2 min trote (sessão mais curta: pernas guardadas para o longão de 30 km). Total do treino: 12 km.",
-              "durationMinutes": 74,
+              "durationMinutes": 77,
               "distanceMeters": 12000,
-              "primaryZone": "Z4",
+              "primaryZone": "Z4-Z5",
               "rpe": 7,
               "completed": false,
               "targetPace": {
                 "low": "5:10",
                 "high": "5:18"
               },
-              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote (sessão mais curta: pernas guardadas para o longão de 30 km)\nVolta à calma: 2,4 km bem leves\nTotal: 12 km"
+              "targetHR": {
+                "low": 176,
+                "high": 182
+              },
+              "humanReadable": "Aquecimento: 3 km leves (FC ≤ 160)\nPrincipal: 3 x 2 km a ~5:15/km, 2 min trote (sessão mais curta: pernas guardadas para o longão de 30 km) | FC alvo: 176–182 bpm\nVolta à calma: 2,4 km bem leves\nTotal: 12 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -2786,16 +3110,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (8 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 54,
+              "durationMinutes": 57,
               "distanceMeters": 8000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "8 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2825,17 +3154,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "8 km em ritmo de conversa (6:10–6:40/km) + 6 strides ao final.",
-              "durationMinutes": 52,
+              "description": "8 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km) + 6 strides ao final.",
+              "durationMinutes": 55,
               "distanceMeters": 8000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "8 km leves (6:10–6:40/km). Finalize com 6 x 20 s de strides relaxados."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "8 km leves (FC 146–160 bpm, ~6:20–7:00/km). Finalize com 6 x 20 s de strides relaxados.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2863,23 +3197,23 @@ ${a.join(`
               "type": "long",
               "name": "Longão 30 km",
               "description": "Ensaio geral: 12 km leves + 10 km a 5:38/km + 8 km leves. Mesmos tênis, roupa e nutrição da prova.",
-              "durationMinutes": 189,
+              "durationMinutes": 201,
               "distanceMeters": 30000,
-              "primaryZone": "Z2 + MP",
+              "primaryZone": "Z2 + Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "humanReadable": "Ensaio geral: 12 km leves + 10 km a 5:38/km + 8 km leves. Mesmos tênis, roupa e nutrição da prova. Total: 30 km.",
-              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+              "notes": "Trechos leves: FC 146–160 (~6:20–7:00/km; no calor, mais devagar). Trechos em ritmo de prova: 5:38/km (FC esperada 168–175). A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 7.2,
+        "totalHours": 7.6,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 6.2,
+            "hours": 6.5,
             "km": 58
           },
           "strength": {
@@ -2895,7 +3229,7 @@ ${a.join(`
       "endDate": "2027-04-11",
       "phase": "Polimento",
       "focus": "Polimento 1: volume ~72%, intensidade mantida",
-      "targetHours": 5.1,
+      "targetHours": 5.4,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -2925,16 +3259,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Ritmo de maratona (polimento)",
               "description": "Ritmo de maratona (polimento). 2 x 2 km a 5:38/km, 1 km leve entre os blocos. Total do treino: 9 km.",
-              "durationMinutes": 56,
+              "durationMinutes": 58,
               "distanceMeters": 9000,
-              "primaryZone": "MP",
+              "primaryZone": "Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "targetPace": {
                 "low": "5:36",
                 "high": "5:42"
               },
-              "humanReadable": "Aquecimento: 2,5 km leves (6:15–6:45/km)\nPrincipal: 2 x 2 km a 5:38/km, 1 km leve entre os blocos\nVolta à calma: 1,5 km bem leves\nTotal: 9 km"
+              "targetHR": {
+                "low": 168,
+                "high": 175
+              },
+              "humanReadable": "Aquecimento: 2,5 km leves (FC ≤ 160)\nPrincipal: 2 x 2 km a 5:38/km, 1 km leve entre os blocos | FC alvo: 168–175 bpm\nVolta à calma: 1,5 km bem leves\nTotal: 9 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -2948,16 +3287,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (7 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 47,
+              "durationMinutes": 50,
               "distanceMeters": 7000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "7 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -2987,17 +3331,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "6 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 39,
+              "description": "6 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 41,
               "distanceMeters": 6000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "6 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "6 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -3025,23 +3374,23 @@ ${a.join(`
               "type": "long",
               "name": "Longão 20 km",
               "description": "16 km leves + 4 km a 5:38/km.",
-              "durationMinutes": 126,
+              "durationMinutes": 134,
               "distanceMeters": 20000,
-              "primaryZone": "Z2 + MP",
+              "primaryZone": "Z2 + Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "humanReadable": "16 km leves + 4 km a 5:38/km. Total: 20 km.",
-              "notes": "Ritmo de longão: 6:15–6:45/km. Parte em ritmo de prova: 5:38/km."
+              "notes": "Trechos leves: FC 146–160 (~6:20–7:00/km; no calor, mais devagar). Trechos em ritmo de prova: 5:38/km (FC esperada 168–175). A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 5.1,
+        "totalHours": 5.4,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 4.5,
+            "hours": 4.7,
             "km": 42
           },
           "strength": {
@@ -3057,7 +3406,7 @@ ${a.join(`
       "endDate": "2027-04-18",
       "phase": "Polimento",
       "focus": "Polimento 2: volume ~55%, pernas frescas",
-      "targetHours": 4.1,
+      "targetHours": 4.2,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -3087,16 +3436,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Ritmo de maratona (curto)",
               "description": "Ritmo de maratona (curto). 3 km contínuos a 5:38/km: sentir o ritmo, sem forçar. Total do treino: 8 km.",
-              "durationMinutes": 50,
+              "durationMinutes": 51,
               "distanceMeters": 8000,
-              "primaryZone": "MP",
+              "primaryZone": "Z4 (ritmo de maratona)",
               "rpe": 6,
               "completed": false,
               "targetPace": {
                 "low": "5:36",
                 "high": "5:42"
               },
-              "humanReadable": "Aquecimento: 3 km leves (6:15–6:45/km)\nPrincipal: 3 km contínuos a 5:38/km: sentir o ritmo, sem forçar\nVolta à calma: 2 km bem leves\nTotal: 8 km"
+              "targetHR": {
+                "low": 168,
+                "high": 175
+              },
+              "humanReadable": "Aquecimento: 3 km leves (FC ≤ 160)\nPrincipal: 3 km contínuos a 5:38/km: sentir o ritmo, sem forçar | FC alvo: 168–175 bpm\nVolta à calma: 2 km bem leves\nTotal: 8 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -3110,16 +3464,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -3149,17 +3508,22 @@ ${a.join(`
               "sport": "run",
               "type": "endurance",
               "name": "Corrida aeróbica leve",
-              "description": "5 km em ritmo de conversa (6:10–6:40/km).",
-              "durationMinutes": 32,
+              "description": "5 km em ritmo de conversa (FC 146–160, ~6:20–7:00/km).",
+              "durationMinutes": 34,
               "distanceMeters": 5000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:10",
-                "high": "6:40"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "5 km leves (6:10–6:40/km)."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "5 km leves (FC 146–160 bpm, ~6:20–7:00/km).",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -3187,26 +3551,31 @@ ${a.join(`
               "type": "long",
               "name": "Longão 13 km",
               "description": "Longão curto e leve, pernas soltas.",
-              "durationMinutes": 82,
+              "durationMinutes": 87,
               "distanceMeters": 13000,
               "primaryZone": "Z2",
               "rpe": 4,
               "completed": false,
               "targetPace": {
-                "low": "6:15",
-                "high": "6:45"
+                "low": "6:20",
+                "high": "7:00"
               },
-              "humanReadable": "Longão curto e leve, pernas soltas. Total: 13 km."
+              "targetHR": {
+                "low": 146,
+                "high": 160
+              },
+              "humanReadable": "Longão curto e leve, pernas soltas. Total: 13 km.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         }
       ],
       "summary": {
-        "totalHours": 4.1,
+        "totalHours": 4.2,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 3.4,
+            "hours": 3.6,
             "km": 32
           },
           "strength": {
@@ -3222,7 +3591,7 @@ ${a.join(`
       "endDate": "2027-04-25",
       "phase": "Polimento",
       "focus": "Semana da prova: frescor, sono e nutrição",
-      "targetHours": 5.8,
+      "targetHours": 5.9,
       "isRecoveryWeek": false,
       "days": [
         {
@@ -3252,16 +3621,21 @@ ${a.join(`
               "type": "tempo",
               "name": "Ativação pré-prova",
               "description": "Ativação pré-prova. 2 km a 5:38/km no meio do treino + 4 strides ao final. Total do treino: 5 km.",
-              "durationMinutes": 31,
+              "durationMinutes": 32,
               "distanceMeters": 5000,
-              "primaryZone": "MP",
+              "primaryZone": "Z4 (ritmo de maratona)",
               "rpe": 5,
               "completed": false,
               "targetPace": {
                 "low": "5:36",
                 "high": "5:42"
               },
-              "humanReadable": "Aquecimento: 2 km leves (6:15–6:45/km)\nPrincipal: 2 km a 5:38/km no meio do treino + 4 strides ao final\nVolta à calma: 1 km bem leves\nTotal: 5 km"
+              "targetHR": {
+                "low": 168,
+                "high": 175
+              },
+              "humanReadable": "Aquecimento: 2 km leves (FC ≤ 160)\nPrincipal: 2 km a 5:38/km no meio do treino + 4 strides ao final | FC alvo: 168–175 bpm\nVolta à calma: 1 km bem leves\nTotal: 5 km",
+              "notes": "A FC demora 2-3 min para subir nas repetições: guie-se pelo ritmo no começo de cada bloco e confira a FC depois."
             }
           ]
         },
@@ -3275,16 +3649,21 @@ ${a.join(`
               "type": "recovery",
               "name": "Corrida de recuperação",
               "description": "Corrida bem leve (6 km) para soltar as pernas depois do treino de qualidade de terça. Ritmo de conversa.",
-              "durationMinutes": 40,
+              "durationMinutes": 43,
               "distanceMeters": 6000,
               "primaryZone": "Z1-Z2",
               "rpe": 3,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela."
+              "targetHR": {
+                "low": 125,
+                "high": 152
+              },
+              "humanReadable": "6 km contínuos, bem leve (6:30–7:00/km). Dia seguinte ao treino de qualidade: mantenha curto e bem leve, de preferência em terreno macio (grama, terra, areia compactada), para proteger a canela.",
+              "notes": "A FC manda nos dias leves: se passar de 160 bpm, afrouxe ou caminhe 1 min. No calor do Rio, 6:50–7:30/km é normal. Hidrate-se e prefira correr cedo."
             }
           ]
         },
@@ -3312,16 +3691,20 @@ ${a.join(`
               "type": "recovery",
               "name": "Shakeout pré-prova",
               "description": "4 km muito leves + 4 strides curtos para ativar. Sem fadiga.",
-              "durationMinutes": 27,
+              "durationMinutes": 28,
               "distanceMeters": 4000,
               "primaryZone": "Z1",
               "rpe": 2,
               "completed": false,
               "targetPace": {
-                "low": "6:30",
-                "high": "7:00"
+                "low": "6:50",
+                "high": "7:30"
               },
-              "humanReadable": "4 km muito leves (6:30–7:00/km) + 4 x 15 s de strides relaxados. Retire o kit (número/chip) hoje."
+              "targetHR": {
+                "low": 125,
+                "high": 150
+              },
+              "humanReadable": "4 km muito leves (FC ≤ 150, ~6:50–7:30/km) + 4 x 15 s de strides relaxados. Retire o kit (número/chip) hoje."
             }
           ]
         },
@@ -3364,11 +3747,11 @@ ${a.join(`
         }
       ],
       "summary": {
-        "totalHours": 5.8,
+        "totalHours": 5.9,
         "bySport": {
           "run": {
             "sessions": 4,
-            "hours": 5.6,
+            "hours": 5.7,
             "km": 57.2
           },
           "strength": {
@@ -3391,7 +3774,7 @@ ${a.join(`
     "pacing": {
       "run": {
         "targetPace": "5:38–5:40/km (meta: 3:58–3:59)",
-        "targetHR": "Sem dados de FC: guie-se por esforço (RPE 6-7/10). Se tiver FC, fique abaixo de 85-88% do LTHR (definido no teste da semana 6)",
+        "targetHR": "FC alvo ~168–175 bpm (Z4). Evite passar de 178 antes do km 30. Em Madri, com clima mais ameno, a FC no mesmo ritmo tende a ficar mais baixa que nos treinos no Rio: use o ritmo como guia principal e a FC como teto",
         "notes": "Sub-4:00 exige 5:41/km; a meta de 5:38–5:40 dá ~1-2 min de margem. Km 1-5 em 5:45–5:50 (largada cheia). Percurso ondulado (~370 m de ganho): nas subidas ajuste o ESFORÇO, não o ritmo, e recupere nas descidas. Passagem na meia em ~1:59–2:00. A prova começa no km 30."
       }
     },
